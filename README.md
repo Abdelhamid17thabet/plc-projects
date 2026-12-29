@@ -29,3 +29,9 @@ The Factory I/O scenes are not included.
 ## Credits
 
 I wrote the programs. The Factory I/O scenes and the exercises came from the course, and most of the production line projects start from the "FactoryIO_Template_S7-1200_V16" project.
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+My programs, diagrams and text are under the [MIT License](LICENSE). It does not cover the course template or the exercises.
